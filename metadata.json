@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Pink Floyd Animals Marathi",
+  "description": "Lyrics for Pink Floyd\u0027s Animals album with Marathi translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
